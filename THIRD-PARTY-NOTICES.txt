@@ -1,16 +1,18 @@
-FLUXO 0.9.44 — THIRD-PARTY NOTICES
-Inventário preliminar de distribuição / Preliminary distribution inventory
+FLUXO 0.9.45 — THIRD-PARTY NOTICES
+Inventário de dependências de produção / Production dependency inventory
+Revisão: 28/11/2026
 
-Os textos abaixo foram recolhidos das dependências instaladas e identificadas no package-lock.json como não exclusivamente de desenvolvimento. A lista é conservadora, não confirma o conteúdo do instalador final. Os direitos e licenças originais permanecem aplicáveis. Não implica parceria ou endosso.
+Inventário conservador baseado em npm ls --omit=dev --all e na listagem do app.asar.
+Inclui dependências que podem não ser distribuídas individualmente. Versões e textos recuperados da cópia local anterior do projeto, com versões coincidentes com o inventário atual.
+Os avisos originais permanecem aplicáveis. LICENSES.chromium.html e LICENSE.electron.txt acompanham a distribuição separadamente.
+A conferência dos textos com o pacote final, componentes NSIS e recursos visuais permanece pendente. Este inventário não certifica conformidade integral.
 
-O arquivo LICENSES.chromium.html acompanha este documento separadamente, sem alterações. Ainda é necessário conferir os componentes do instalador NSIS, recursos visuais, fontes e o pacote final.
-
-
-==============================================================================
+========================================================================
 @electron-internal/extract-zip @ 1.0.10 | MIT
-==============================================================================
+========================================================================
 
 --- @electron-internal/extract-zip/LICENSE ---
+
 MIT License
 
 Copyright (c) Contributors to the Electron project
@@ -33,12 +35,12 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-
-==============================================================================
+========================================================================
 @electron-toolkit/preload @ 3.0.2 | MIT
-==============================================================================
+========================================================================
 
 --- @electron-toolkit/preload/LICENSE ---
+
 MIT License
 
 Copyright (c) 2022-present, Alex.Wei
@@ -61,12 +63,12 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-
-==============================================================================
+========================================================================
 @electron-toolkit/utils @ 4.0.0 | MIT
-==============================================================================
+========================================================================
 
 --- @electron-toolkit/utils/LICENSE ---
+
 MIT License
 
 Copyright (c) 2022-present, Alex.Wei
@@ -89,12 +91,12 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-
-==============================================================================
+========================================================================
 @electron/get @ 5.1.0 | MIT
-==============================================================================
+========================================================================
 
 --- @electron/get/LICENSE ---
+
 MIT License
 
 Copyright (c) Contributors to the Electron project
@@ -117,12 +119,12 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-
-==============================================================================
+========================================================================
 @reduxjs/toolkit @ 2.15.0 | MIT
-==============================================================================
+========================================================================
 
 --- @reduxjs/toolkit/LICENSE ---
+
 MIT License
 
 Copyright (c) 2018 Mark Erikson
@@ -145,12 +147,12 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-
-==============================================================================
+========================================================================
 @standard-schema/spec @ 1.1.0 | MIT
-==============================================================================
+========================================================================
 
 --- @standard-schema/spec/LICENSE ---
+
 MIT License
 
 Copyright (c) 2024 Colin McDonnell
@@ -173,11 +175,12 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-==============================================================================
+========================================================================
 @standard-schema/utils @ 0.3.0 | MIT
-==============================================================================
+========================================================================
 
 --- @standard-schema/utils/LICENSE ---
+
 MIT License
 
 Copyright (c) 2024 Fabian Hiller
@@ -200,12 +203,13 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-==============================================================================
+========================================================================
 @types/d3-array @ 3.2.2 | MIT
-==============================================================================
+========================================================================
 
 --- @types/d3-array/LICENSE ---
-    MIT License
+
+MIT License
 
     Copyright (c) Microsoft Corporation.
 
@@ -227,13 +231,13 @@ SOFTWARE.
     OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
     SOFTWARE
 
-
-==============================================================================
+========================================================================
 @types/d3-color @ 3.1.3 | MIT
-==============================================================================
+========================================================================
 
 --- @types/d3-color/LICENSE ---
-    MIT License
+
+MIT License
 
     Copyright (c) Microsoft Corporation.
 
@@ -255,13 +259,13 @@ SOFTWARE.
     OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
     SOFTWARE
 
-
-==============================================================================
+========================================================================
 @types/d3-ease @ 3.0.2 | MIT
-==============================================================================
+========================================================================
 
 --- @types/d3-ease/LICENSE ---
-    MIT License
+
+MIT License
 
     Copyright (c) Microsoft Corporation.
 
@@ -283,13 +287,13 @@ SOFTWARE.
     OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
     SOFTWARE
 
-
-==============================================================================
+========================================================================
 @types/d3-interpolate @ 3.0.4 | MIT
-==============================================================================
+========================================================================
 
 --- @types/d3-interpolate/LICENSE ---
-    MIT License
+
+MIT License
 
     Copyright (c) Microsoft Corporation.
 
@@ -311,13 +315,13 @@ SOFTWARE.
     OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
     SOFTWARE
 
-
-==============================================================================
+========================================================================
 @types/d3-path @ 3.1.1 | MIT
-==============================================================================
+========================================================================
 
 --- @types/d3-path/LICENSE ---
-    MIT License
+
+MIT License
 
     Copyright (c) Microsoft Corporation.
 
@@ -339,13 +343,13 @@ SOFTWARE.
     OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
     SOFTWARE
 
-
-==============================================================================
+========================================================================
 @types/d3-scale @ 4.0.9 | MIT
-==============================================================================
+========================================================================
 
 --- @types/d3-scale/LICENSE ---
-    MIT License
+
+MIT License
 
     Copyright (c) Microsoft Corporation.
 
@@ -367,13 +371,13 @@ SOFTWARE.
     OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
     SOFTWARE
 
-
-==============================================================================
+========================================================================
 @types/d3-shape @ 3.2.0 | MIT
-==============================================================================
+========================================================================
 
 --- @types/d3-shape/LICENSE ---
-    MIT License
+
+MIT License
 
     Copyright (c) Microsoft Corporation.
 
@@ -395,13 +399,13 @@ SOFTWARE.
     OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
     SOFTWARE
 
-
-==============================================================================
+========================================================================
 @types/d3-time @ 3.0.4 | MIT
-==============================================================================
+========================================================================
 
 --- @types/d3-time/LICENSE ---
-    MIT License
+
+MIT License
 
     Copyright (c) Microsoft Corporation.
 
@@ -423,13 +427,13 @@ SOFTWARE.
     OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
     SOFTWARE
 
-
-==============================================================================
+========================================================================
 @types/d3-timer @ 3.0.2 | MIT
-==============================================================================
+========================================================================
 
 --- @types/d3-timer/LICENSE ---
-    MIT License
+
+MIT License
 
     Copyright (c) Microsoft Corporation.
 
@@ -451,13 +455,13 @@ SOFTWARE.
     OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
     SOFTWARE
 
-
-==============================================================================
+========================================================================
 @types/node @ 24.19.4 | MIT
-==============================================================================
+========================================================================
 
 --- @types/node/LICENSE ---
-    MIT License
+
+MIT License
 
     Copyright (c) Microsoft Corporation.
 
@@ -479,13 +483,13 @@ SOFTWARE.
     OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
     SOFTWARE
 
-
-==============================================================================
+========================================================================
 @types/react @ 19.3.3 | MIT
-==============================================================================
+========================================================================
 
 --- @types/react/LICENSE ---
-    MIT License
+
+MIT License
 
     Copyright (c) Microsoft Corporation.
 
@@ -507,13 +511,13 @@ SOFTWARE.
     OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
     SOFTWARE
 
-
-==============================================================================
+========================================================================
 @types/use-sync-external-store @ 0.0.6 | MIT
-==============================================================================
+========================================================================
 
 --- @types/use-sync-external-store/LICENSE ---
-    MIT License
+
+MIT License
 
     Copyright (c) Microsoft Corporation.
 
@@ -535,12 +539,12 @@ SOFTWARE.
     OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
     SOFTWARE
 
-
-==============================================================================
+========================================================================
 clsx @ 2.1.1 | MIT
-==============================================================================
+========================================================================
 
 --- clsx/license ---
+
 MIT License
 
 Copyright (c) Luke Edwards <luke.edwards05@gmail.com> (lukeed.com)
@@ -551,12 +555,12 @@ The above copyright notice and this permission notice shall be included in all c
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-
-==============================================================================
+========================================================================
 csstype @ 3.2.4 | MIT
-==============================================================================
+========================================================================
 
 --- csstype/LICENSE ---
+
 Copyright (c) 2017-2018 Fredrik Nicol
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -577,12 +581,12 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-
-==============================================================================
+========================================================================
 d3-array @ 3.2.5 | ISC
-==============================================================================
+========================================================================
 
 --- d3-array/LICENSE ---
+
 Copyright 2010-2026 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
@@ -597,12 +601,12 @@ OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
 TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 
-
-==============================================================================
+========================================================================
 d3-color @ 3.1.1 | ISC
-==============================================================================
+========================================================================
 
 --- d3-color/LICENSE ---
+
 Copyright 2010-2026 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
@@ -617,12 +621,12 @@ OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
 TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 
-
-==============================================================================
+========================================================================
 d3-ease @ 3.0.2 | BSD-3-Clause
-==============================================================================
+========================================================================
 
 --- d3-ease/LICENSE ---
+
 Copyright 2010-2026 Mike Bostock
 Copyright 2001 Robert Penner
 All rights reserved.
@@ -652,12 +656,12 @@ ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
-
-==============================================================================
+========================================================================
 d3-format @ 3.1.3 | ISC
-==============================================================================
+========================================================================
 
 --- d3-format/LICENSE ---
+
 Copyright 2010-2026 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
@@ -672,12 +676,12 @@ OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
 TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 
-
-==============================================================================
+========================================================================
 d3-interpolate @ 3.0.2 | ISC
-==============================================================================
+========================================================================
 
 --- d3-interpolate/LICENSE ---
+
 Copyright 2010-2026 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
@@ -692,12 +696,12 @@ OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
 TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 
-
-==============================================================================
+========================================================================
 d3-path @ 3.1.1 | ISC
-==============================================================================
+========================================================================
 
 --- d3-path/LICENSE ---
+
 Copyright 2015-2026 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
@@ -712,12 +716,12 @@ OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
 TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 
-
-==============================================================================
+========================================================================
 d3-scale @ 4.0.3 | ISC
-==============================================================================
+========================================================================
 
 --- d3-scale/LICENSE ---
+
 Copyright 2010-2026 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
@@ -732,12 +736,12 @@ OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
 TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 
-
-==============================================================================
+========================================================================
 d3-shape @ 3.2.1 | ISC
-==============================================================================
+========================================================================
 
 --- d3-shape/LICENSE ---
+
 Copyright 2010-2026 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
@@ -752,12 +756,12 @@ OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
 TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 
-
-==============================================================================
+========================================================================
 d3-time @ 3.1.1 | ISC
-==============================================================================
+========================================================================
 
 --- d3-time/LICENSE ---
+
 Copyright 2010-2026 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
@@ -772,12 +776,12 @@ OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
 TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 
-
-==============================================================================
+========================================================================
 d3-time-format @ 4.1.1 | ISC
-==============================================================================
+========================================================================
 
 --- d3-time-format/LICENSE ---
+
 Copyright 2010-2026 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
@@ -792,12 +796,12 @@ OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
 TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 
-
-==============================================================================
+========================================================================
 d3-timer @ 3.0.2 | ISC
-==============================================================================
+========================================================================
 
 --- d3-timer/LICENSE ---
+
 Copyright 2010-2026 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
@@ -812,12 +816,12 @@ OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
 TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 
-
-==============================================================================
+========================================================================
 debug @ 4.4.3 | MIT
-==============================================================================
+========================================================================
 
 --- debug/LICENSE ---
+
 (The MIT License)
 
 Copyright (c) 2014-2017 TJ Holowaychuk <tj@vision-media.ca>
@@ -838,13 +842,12 @@ IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMA
 WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-
-
-==============================================================================
+========================================================================
 decimal.js-light @ 2.5.1 | MIT
-==============================================================================
+========================================================================
 
 --- decimal.js-light/LICENCE.md ---
+
 The MIT Expat Licence.
 
 Copyright (c) 2020 Michael Mclaughlin
@@ -868,39 +871,12 @@ CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
 TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-
-
-==============================================================================
+========================================================================
 electron @ 44.11.6 | MIT
-==============================================================================
-
---- electron/dist/LICENSE ---
-Copyright (c) Electron contributors
-Copyright (c) 2013-2020 GitHub Inc.
-
-Permission is hereby granted, free of charge, to any person obtaining
-a copy of this software and associated documentation files (the
-"Software"), to deal in the Software without restriction, including
-without limitation the rights to use, copy, modify, merge, publish,
-distribute, sublicense, and/or sell copies of the Software, and to
-permit persons to whom the Software is furnished to do so, subject to
-the following conditions:
-
-The above copyright notice and this permission notice shall be
-included in all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
-EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
-NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
-LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
-OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
-WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-
-
-Arquivo separado: LICENSES.chromium.html (original do Electron).
+========================================================================
 
 --- electron/LICENSE ---
+
 Copyright (c) Electron contributors
 Copyright (c) 2013-2020 GitHub Inc.
 
@@ -923,12 +899,12 @@ LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
 OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-
-==============================================================================
+========================================================================
 env-paths @ 3.0.0 | MIT
-==============================================================================
+========================================================================
 
 --- env-paths/license ---
+
 MIT License
 
 Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
@@ -939,12 +915,12 @@ The above copyright notice and this permission notice shall be included in all c
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-
-==============================================================================
+========================================================================
 es-toolkit @ 1.53.2 | MIT
-==============================================================================
+========================================================================
 
 --- es-toolkit/LICENSE ---
+
 MIT License
 
 Copyright (c) 2024 Viva Republica, Inc.
@@ -967,8 +943,8 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-
 --- es-toolkit/NOTICE ---
+
 es-toolkit
 
 Parts of the test suite and compatibility layer in es-toolkit/compat are
@@ -1009,12 +985,12 @@ LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
 OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-
-==============================================================================
+========================================================================
 eventemitter3 @ 5.0.4 | MIT
-==============================================================================
+========================================================================
 
 --- eventemitter3/LICENSE ---
+
 The MIT License (MIT)
 
 Copyright (c) 2014 Arnout Kazemier
@@ -1037,12 +1013,12 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-
-==============================================================================
+========================================================================
 framer-motion @ 14.14.0 | MIT
-==============================================================================
+========================================================================
 
 --- framer-motion/LICENSE.md ---
+
 The MIT License (MIT)
 
 Copyright (c) 2018 Framer B.V.
@@ -1065,12 +1041,12 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-
-==============================================================================
+========================================================================
 graceful-fs @ 4.2.12 | BlueOak-1.0.0
-==============================================================================
+========================================================================
 
 --- graceful-fs/LICENSE.md ---
+
 # Blue Oak Model License
 
 Version 1.0.0
@@ -1127,12 +1103,12 @@ without any warranty or condition, and no contributor
 will be liable to anyone for any damages related to this
 software or this license, under any kind of legal claim.***
 
-
-==============================================================================
+========================================================================
 immer @ 11.2.13 | MIT
-==============================================================================
+========================================================================
 
 --- immer/LICENSE ---
+
 MIT License
 
 Copyright (c) 2017 Michel Weststrate
@@ -1155,12 +1131,12 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-
-==============================================================================
+========================================================================
 internmap @ 2.0.3 | ISC
-==============================================================================
+========================================================================
 
 --- internmap/LICENSE ---
+
 Copyright 2021 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
@@ -1175,20 +1151,12 @@ OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
 TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 
-
-==============================================================================
+========================================================================
 lucide-react @ 1.82.0 | ISC
-==============================================================================
-
---- lucide-react/dist/esm/icons/copyright.mjs ---
-export { default } from './circle-letter-c.mjs';
-//# sourceMappingURL=copyright.mjs.map
-
-
---- lucide-react/dist/esm/icons/copyright.mjs.map ---
-{"version":3,"file":"copyright.mjs","sources":[],"sourcesContent":[],"names":[],"mappings":""}
+========================================================================
 
 --- lucide-react/LICENSE ---
+
 ISC License
 
 Copyright (c) 2026 Lucide Icons and Contributors
@@ -1233,12 +1201,12 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-
-==============================================================================
+========================================================================
 motion @ 14.14.0 | MIT
-==============================================================================
+========================================================================
 
 --- motion/LICENSE.md ---
+
 The MIT License (MIT)
 
 Copyright (c) 2024 [Motion](https://motion.dev) B.V.
@@ -1261,12 +1229,12 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-
-==============================================================================
+========================================================================
 motion-dom @ 14.14.0 | MIT
-==============================================================================
+========================================================================
 
 --- motion-dom/LICENSE.md ---
+
 The MIT License (MIT)
 
 Copyright (c) 2024 [Motion](https://motion.dev) B.V.
@@ -1289,12 +1257,12 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-
-==============================================================================
+========================================================================
 motion-utils @ 14.7.0 | MIT
-==============================================================================
+========================================================================
 
 --- motion-utils/LICENSE.md ---
+
 The MIT License (MIT)
 
 Copyright (c) 2024 [Motion](https://motion.dev) B.V.
@@ -1317,12 +1285,12 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-
-==============================================================================
+========================================================================
 ms @ 2.1.3 | MIT
-==============================================================================
+========================================================================
 
 --- ms/license.md ---
+
 The MIT License (MIT)
 
 Copyright (c) 2020 Vercel, Inc.
@@ -1345,12 +1313,12 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-
-==============================================================================
+========================================================================
 progress @ 2.0.3 | MIT
-==============================================================================
+========================================================================
 
 --- progress/LICENSE ---
+
 (The MIT License)
 
 Copyright (c) 2017 TJ Holowaychuk <tj@vision-media.ca>
@@ -1374,12 +1342,12 @@ CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
 TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-
-==============================================================================
+========================================================================
 react @ 19.3.1 | MIT
-==============================================================================
+========================================================================
 
 --- react/LICENSE ---
+
 MIT License
 
 Copyright (c) Meta Platforms, Inc. and affiliates.
@@ -1402,12 +1370,12 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-
-==============================================================================
+========================================================================
 react-dom @ 19.3.1 | MIT
-==============================================================================
+========================================================================
 
 --- react-dom/LICENSE ---
+
 MIT License
 
 Copyright (c) Meta Platforms, Inc. and affiliates.
@@ -1430,12 +1398,12 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-
-==============================================================================
+========================================================================
 react-is @ 16.13.1 | MIT
-==============================================================================
+========================================================================
 
 --- react-is/LICENSE ---
+
 MIT License
 
 Copyright (c) Facebook, Inc. and its affiliates.
@@ -1458,12 +1426,12 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-
-==============================================================================
+========================================================================
 react-redux @ 9.3.1 | MIT
-==============================================================================
+========================================================================
 
 --- react-redux/LICENSE.md ---
+
 The MIT License (MIT)
 
 Copyright (c) 2015-present Dan Abramov
@@ -1486,12 +1454,12 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-
-==============================================================================
+========================================================================
 recharts @ 3.11.1 | MIT
-==============================================================================
+========================================================================
 
 --- recharts/LICENSE ---
+
 The MIT License (MIT)
 
 Copyright (c) 2015-present recharts
@@ -1514,13 +1482,12 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-
-
-==============================================================================
+========================================================================
 redux @ 5.0.1 | MIT
-==============================================================================
+========================================================================
 
 --- redux/LICENSE.md ---
+
 The MIT License (MIT)
 
 Copyright (c) 2015-present Dan Abramov
@@ -1543,12 +1510,12 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-
-==============================================================================
+========================================================================
 redux-thunk @ 3.1.0 | MIT
-==============================================================================
+========================================================================
 
 --- redux-thunk/LICENSE.md ---
+
 The MIT License (MIT)
 
 Copyright (c) 2015-present Dan Abramov
@@ -1571,12 +1538,12 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-
-==============================================================================
+========================================================================
 reselect @ 5.2.0 | MIT
-==============================================================================
+========================================================================
 
 --- reselect/LICENSE ---
+
 The MIT License (MIT)
 
 Copyright (c) 2015-2018 Reselect Contributors
@@ -1599,12 +1566,12 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-
-==============================================================================
+========================================================================
 scheduler @ 0.28.0 | MIT
-==============================================================================
+========================================================================
 
 --- scheduler/LICENSE ---
+
 MIT License
 
 Copyright (c) Meta Platforms, Inc. and affiliates.
@@ -1627,12 +1594,12 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-
-==============================================================================
+========================================================================
 semver @ 7.8.6 | ISC
-==============================================================================
+========================================================================
 
 --- semver/LICENSE ---
+
 The ISC License
 
 Copyright (c) Isaac Z. Schlueter and Contributors
@@ -1649,14 +1616,13 @@ WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
 ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR
 IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 
-
-==============================================================================
+========================================================================
 sumchecker @ 3.0.1 | Apache-2.0
-==============================================================================
+========================================================================
 
 --- sumchecker/LICENSE ---
 
-                                 Apache License
+Apache License
                            Version 2.0, January 2004
                         http://www.apache.org/licenses/
 
@@ -1858,12 +1824,12 @@ sumchecker @ 3.0.1 | Apache-2.0
    See the License for the specific language governing permissions and
    limitations under the License.
 
-
-==============================================================================
+========================================================================
 tiny-invariant @ 1.3.3 | MIT
-==============================================================================
+========================================================================
 
 --- tiny-invariant/LICENSE ---
+
 MIT License
 
 Copyright (c) 2019 Alexander Reardon
@@ -1886,11 +1852,12 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-==============================================================================
+========================================================================
 tslib @ 2.9.1 | 0BSD
-==============================================================================
+========================================================================
 
 --- tslib/LICENSE.txt ---
+
 Copyright (c) Microsoft Corporation.
 
 Permission to use, copy, modify, and/or distribute this software for any
@@ -1904,35 +1871,12 @@ LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR
 OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
 PERFORMANCE OF THIS SOFTWARE.
 
-==============================================================================
+========================================================================
 undici @ 7.30.2 | MIT
-==============================================================================
-
---- undici/lib/web/fetch/LICENSE ---
-MIT License
-
-Copyright (c) 2020 Ethan Arrowood
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-
+========================================================================
 
 --- undici/LICENSE ---
+
 MIT License
 
 Copyright (c) Matteo Collina and Undici contributors
@@ -1955,12 +1899,12 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-
-==============================================================================
+========================================================================
 undici-types @ 7.24.6 | MIT
-==============================================================================
+========================================================================
 
 --- undici-types/LICENSE ---
+
 MIT License
 
 Copyright (c) Matteo Collina and Undici contributors
@@ -1983,12 +1927,12 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-
-==============================================================================
+========================================================================
 use-sync-external-store @ 1.7.0 | MIT
-==============================================================================
+========================================================================
 
 --- use-sync-external-store/LICENSE ---
+
 MIT License
 
 Copyright (c) Meta Platforms, Inc. and affiliates.
@@ -2011,272 +1955,12 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-
-==============================================================================
+========================================================================
 victory-vendor @ 37.4.1 | MIT AND ISC AND BSD-3-Clause
-==============================================================================
-
---- victory-vendor/lib-vendor/d3-array/LICENSE ---
-Copyright 2010-2022 Mike Bostock
-
-Permission to use, copy, modify, and/or distribute this software for any purpose
-with or without fee is hereby granted, provided that the above copyright notice
-and this permission notice appear in all copies.
-
-THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH
-REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND
-FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
-INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS
-OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
-TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
-THIS SOFTWARE.
-
-
---- victory-vendor/lib-vendor/d3-color/LICENSE ---
-Copyright 2010-2022 Mike Bostock
-
-Permission to use, copy, modify, and/or distribute this software for any purpose
-with or without fee is hereby granted, provided that the above copyright notice
-and this permission notice appear in all copies.
-
-THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH
-REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND
-FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
-INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS
-OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
-TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
-THIS SOFTWARE.
-
-
---- victory-vendor/lib-vendor/d3-ease/LICENSE ---
-Copyright 2010-2021 Mike Bostock
-Copyright 2001 Robert Penner
-All rights reserved.
-
-Redistribution and use in source and binary forms, with or without modification,
-are permitted provided that the following conditions are met:
-
-* Redistributions of source code must retain the above copyright notice, this
-  list of conditions and the following disclaimer.
-
-* Redistributions in binary form must reproduce the above copyright notice,
-  this list of conditions and the following disclaimer in the documentation
-  and/or other materials provided with the distribution.
-
-* Neither the name of the author nor the names of contributors may be used to
-  endorse or promote products derived from this software without specific prior
-  written permission.
-
-THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
-ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
-ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
-
-
---- victory-vendor/lib-vendor/d3-format/LICENSE ---
-Copyright 2010-2021 Mike Bostock
-
-Permission to use, copy, modify, and/or distribute this software for any purpose
-with or without fee is hereby granted, provided that the above copyright notice
-and this permission notice appear in all copies.
-
-THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH
-REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND
-FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
-INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS
-OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
-TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
-THIS SOFTWARE.
-
-
---- victory-vendor/lib-vendor/d3-interpolate/LICENSE ---
-Copyright 2010-2021 Mike Bostock
-
-Permission to use, copy, modify, and/or distribute this software for any purpose
-with or without fee is hereby granted, provided that the above copyright notice
-and this permission notice appear in all copies.
-
-THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH
-REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND
-FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
-INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS
-OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
-TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
-THIS SOFTWARE.
-
-
---- victory-vendor/lib-vendor/d3-path/LICENSE ---
-Copyright 2015-2021 Mike Bostock
-
-Permission to use, copy, modify, and/or distribute this software for any purpose
-with or without fee is hereby granted, provided that the above copyright notice
-and this permission notice appear in all copies.
-
-THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH
-REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND
-FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
-INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS
-OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
-TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
-THIS SOFTWARE.
-
-
---- victory-vendor/lib-vendor/d3-scale/LICENSE ---
-Copyright 2010-2021 Mike Bostock
-
-Permission to use, copy, modify, and/or distribute this software for any purpose
-with or without fee is hereby granted, provided that the above copyright notice
-and this permission notice appear in all copies.
-
-THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH
-REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND
-FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
-INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS
-OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
-TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
-THIS SOFTWARE.
-
-
---- victory-vendor/lib-vendor/d3-shape/LICENSE ---
-Copyright 2010-2021 Mike Bostock
-
-Permission to use, copy, modify, and/or distribute this software for any purpose
-with or without fee is hereby granted, provided that the above copyright notice
-and this permission notice appear in all copies.
-
-THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH
-REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND
-FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
-INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS
-OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
-TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
-THIS SOFTWARE.
-
-
---- victory-vendor/lib-vendor/d3-time/LICENSE ---
-Copyright 2010-2021 Mike Bostock
-
-Permission to use, copy, modify, and/or distribute this software for any purpose
-with or without fee is hereby granted, provided that the above copyright notice
-and this permission notice appear in all copies.
-
-THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH
-REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND
-FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
-INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS
-OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
-TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
-THIS SOFTWARE.
-
-
---- victory-vendor/lib-vendor/d3-time-format/LICENSE ---
-Copyright 2010-2021 Mike Bostock
-
-Permission to use, copy, modify, and/or distribute this software for any purpose
-with or without fee is hereby granted, provided that the above copyright notice
-and this permission notice appear in all copies.
-
-THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH
-REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND
-FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
-INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS
-OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
-TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
-THIS SOFTWARE.
-
-
---- victory-vendor/lib-vendor/d3-timer/LICENSE ---
-Copyright 2010-2021 Mike Bostock
-
-Permission to use, copy, modify, and/or distribute this software for any purpose
-with or without fee is hereby granted, provided that the above copyright notice
-and this permission notice appear in all copies.
-
-THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH
-REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND
-FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
-INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS
-OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
-TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
-THIS SOFTWARE.
-
-
---- victory-vendor/lib-vendor/d3-voronoi/LICENSE ---
-Copyright 2010-2016 Mike Bostock
-All rights reserved.
-
-Redistribution and use in source and binary forms, with or without modification,
-are permitted provided that the following conditions are met:
-
-* Redistributions of source code must retain the above copyright notice, this
-  list of conditions and the following disclaimer.
-
-* Redistributions in binary form must reproduce the above copyright notice,
-  this list of conditions and the following disclaimer in the documentation
-  and/or other materials provided with the distribution.
-
-* Neither the name of the author nor the names of contributors may be used to
-  endorse or promote products derived from this software without specific prior
-  written permission.
-
-THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
-ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
-ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
-
-Copyright (C) 2010-2013 Raymond Hill
-https://github.com/gorhill/Javascript-Voronoi
-
-Licensed under The MIT License
-http://en.wikipedia.org/wiki/MIT_License
-
-Permission is hereby granted, free of charge, to any person obtaining a copy of
-this software and associated documentation files (the "Software"), to deal in
-the Software without restriction, including without limitation the rights to
-use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
-the Software, and to permit persons to whom the Software is furnished to do so,
-subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
-FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
-COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
-IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
-CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-
-
---- victory-vendor/lib-vendor/internmap/LICENSE ---
-Copyright 2021 Mike Bostock
-
-Permission to use, copy, modify, and/or distribute this software for any purpose
-with or without fee is hereby granted, provided that the above copyright notice
-and this permission notice appear in all copies.
-
-THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH
-REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND
-FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
-INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS
-OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
-TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
-THIS SOFTWARE.
-
+========================================================================
 
 --- victory-vendor/LICENSE.txt ---
+
 The MIT License (MIT)
 
 Copyright (c) 2015-2026 Nearform.
