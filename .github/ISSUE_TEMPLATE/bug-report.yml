@@ -1,0 +1,100 @@
+name: Reportar bug
+description: Informe um problema encontrado no Fluxo.
+title: "[BUG] "
+labels: ["bug"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por contribuir com o desenvolvimento do Fluxo!
+
+        Não compartilhe senhas, dados financeiros reais, códigos de recuperação ou arquivos de backup.
+
+        Less noise. More control.
+
+  - type: input
+    id: version
+    attributes:
+      label: Versão do Fluxo
+      placeholder: Ex. 0.9.44
+    validations:
+      required: true
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: Sistema operacional
+      options:
+        - Windows 11
+        - Windows 10
+        - Outro
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Categoria do problema
+      options:
+        - Interface visual
+        - Funcionamento geral
+        - Cálculos financeiros
+        - Desempenho
+        - Spotify ou mídia
+        - Discord Rich Presence
+        - Segurança
+        - Backup e recuperação
+        - Instalação ou atualização
+        - Outro
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Descrição do problema
+      description: Explique o que aconteceu.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Passos para reproduzir
+      placeholder: |
+        1. Abra o Fluxo.
+        2. Acesse...
+        3. O problema acontece...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Comportamento esperado
+      description: O que deveria acontecer?
+    validations:
+      required: true
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Capturas de tela
+      description: Opcional. Oculte todas as informações pessoais e financeiras.
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Informações adicionais
+      description: Caso seja uma vulnerabilidade de segurança, não publique detalhes aqui. Utilize o canal privado de segurança.
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmação
+      options:
+        - label: Verifiquei que não incluí informações pessoais ou financeiras neste relato.
+          required: true
+        - label: Entendo que o Fluxo está em fase beta.
+          required: true
