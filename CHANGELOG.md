@@ -2,58 +2,44 @@
 
 Todas as alterações relevantes do Fluxo serão documentadas neste arquivo.
 
-## [0.9.44] — Public Beta
+## [0.9.45] — Public Beta Distribution
 
-### Integridade financeira
-- Correção dos vencimentos recorrentes.
-- Preservação do dia original das assinaturas.
-- Melhorias na validação de datas.
-- 33 testes financeiros automatizados aprovados em ambiente isolado.
+### Distribuição
+- Preparação da primeira distribuição pública do Fluxo.
+- Instalador personalizado para Windows x64.
+- Aviso de versão beta durante a instalação.
+- Correção da codificação de caracteres do instalador.
+- Geração de arquivo SHA-256 para verificação de integridade.
+- Identificação Public Beta nas configurações.
+
+### Suporte e comunidade
+- Integração com o repositório oficial no GitHub.
+- Acesso à central de relatos de bugs e sugestões.
+- Consulta manual de novas versões.
+- Canal privado para relatos de vulnerabilidades.
 
 ### Segurança e privacidade
-- Armazenamento financeiro local.
-- Proteção opcional por senha.
-- Bloqueio automático por inatividade.
-- Bloqueio integrado à sessão do Windows.
-- Proteção contra tentativas consecutivas de acesso.
-- Recuperação offline.
-- Backups portáteis protegidos.
-- Reforço das permissões internas do Electron.
+- Abertura de links oficiais por meio de endereços autorizados.
+- Atualização da documentação interna de privacidade e termos.
+- Acesso aos documentos oficiais pelas configurações.
+- Revisão preliminar do conteúdo distribuído.
+- Atualização do inventário de licenças de terceiros.
 
-### Funcionalidades
-- Perfil local opcional.
-- Controle de receitas e despesas.
-- Gerenciamento de carteiras.
-- Planejamento financeiro.
-- Parcelamentos e transferências.
-- Relatórios financeiros em PDF.
-- Calendário financeiro.
-- Temas e personalização.
-
-### Integrações
-- Controle de mídia pela sessão nativa do Windows.
-- Capas de álbuns sem autenticação na API do Spotify.
-- Discord Rich Presence opcional.
-
-### Removido
-- Autenticação online pelo Supabase.
-- Cadastro e recuperação por e-mail.
-- Dependência da API oficial do Spotify.
-- Consultas externas ao iTunes.
+### Validação técnica
+- 33 testes financeiros automatizados aprovados.
+- Nenhuma vulnerabilidade reportada na auditoria npm de produção.
+- Verificação preliminar de arquivos sensíveis e credenciais.
+- Validação da integridade SHA-256 do instalador.
+- Teste de recuperação de acesso offline.
+- Teste de instalação no Windows.
 
 ### Limitações conhecidas
-- Pequeno atraso na atualização do progresso de mídia.
-- Testes de restauração entre computadores ainda em andamento.
-- Auditoria das dependências de compilação em acompanhamento.
-- Documentação jurídica preliminar.
-
-## Próximas versões
-
-- Correções de bugs reportados pela comunidade.
-- Melhorias de desempenho e estabilidade.
-- Refinamentos de interface.
-- Ampliação dos testes de segurança.
-- Consolidação da documentação.
+- Instalador ainda sem assinatura digital.
+- Possíveis avisos do Windows SmartScreen.
+- Seis alertas moderados na cadeia de dependências de compilação.
+- Revisão de segurança e licenciamento ainda em acompanhamento.
+- Atualizações consultadas manualmente.
+- Possibilidade de bugs e inconsistências durante a beta.
 
 ---
 
