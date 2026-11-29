@@ -82,6 +82,19 @@ Consulte os documentos de licenciamento disponíveis no repositório:
 - [Avisos de terceiros](THIRD-PARTY-NOTICES.txt)
 - [Licenças do Chromium](LICENSES.chromium.html)
 
+### Coleção FLUXO Nature
+
+As fotografias da coleção FLUXO Nature não estão sujeitas às restrições da licença proprietária do aplicativo.
+
+Cada fotografia e suas adaptações permanecem sujeitas à licença individual indicada no documento NATURE-CREDITS.md.
+
+Os direitos de utilização, adaptação e redistribuição concedidos pelas respectivas licenças Creative Commons permanecem preservados.
+
+A licença proprietária do Fluxo não impõe restrições adicionais às fotografias licenciadas por terceiros.
+
+Consulte os [créditos e licenças das fotografias](NATURE-CREDITS.md).
+
+
 ## 6. Personalização e conteúdo do usuário
 
 O Fluxo permite a utilização de imagens selecionadas pelo usuário para personalização local.

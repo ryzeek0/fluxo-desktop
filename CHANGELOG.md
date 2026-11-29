@@ -3,6 +3,48 @@
 
 Todas as alterações relevantes do Fluxo serão documentadas neste arquivo.
 
+## [0.9.47 — Revisão 2] — 29/11/2026
+
+### Qualidade e estabilidade
+- Revisão e organização dos módulos TypeScript e React.
+- Redução das ocorrências do ESLint para zero no ciclo de estabilização.
+- Revisão preliminar das proteções IPC.
+- Suíte com 92 testes automatizados.
+- 76 testes financeiros e 16 testes de segurança.
+
+### Precisão financeira
+- Correções nas previsões financeiras recorrentes.
+- Correção de vencimentos em meses mais curtos.
+- Ampliação dos testes de regressão financeira.
+
+### FLUXO Nature
+- Substituição das paisagens anteriores por 13 fotografias do Wikimedia Commons.
+- Otimização das imagens para WebP.
+- Inclusão dos créditos e licenças individuais.
+- Remoção das 21 paisagens procedurais.
+- Remoção das miniaturas e prévias nas configurações.
+- Preservação dos modos Imersivo, Split View e Minimalista.
+- Preservação da importação de imagens pessoais.
+
+### Distribuição
+- Otimização do empacotamento.
+- Exclusão de backups e compilações antigas do pacote.
+- Instalador de aproximadamente 138,5 MiB.
+- Atualização do SHA256.txt.
+- Inclusão do NATURE-CREDITS.md.
+- Atualização da release existente pelo GitHub CLI.
+- Preservação da versão pública e da tag v0.9.47.
+
+### Limitações e pendências
+- Instalador sem assinatura digital.
+- Possíveis avisos do Windows SmartScreen.
+- Revisão integral das licenças em acompanhamento.
+- Validação isolada da restauração de backups pendente.
+- Auditoria completa de segurança ainda não realizada.
+
+---
+
+
 ## [0.9.47] — Public Beta
 
 ### Interface e experiência do usuário

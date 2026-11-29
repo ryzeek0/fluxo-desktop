@@ -1,4 +1,4 @@
-FLUXO 0.9.47 — THIRD-PARTY NOTICES
+FLUXO 0.9.47 REV. 2 — THIRD-PARTY NOTICES
 Inventário preliminar / Preliminary third-party inventory
 Revisão documental: 29/11/2026
 
@@ -14,13 +14,22 @@ arquivos LICENSES.chromium.html e LICENSE.electron.txt na distribuição
 0.9.47 e os avisos aplicáveis aos componentes NSIS devem ser conferidos.
 
 RECURSOS VISUAIS E MARCAS
-Imagens de paisagens, ícones, fontes, logotipos e marcas de terceiros
-permanecem sujeitos aos direitos e condições de seus respectivos titulares.
-A origem, autoria, licença e permissão de redistribuição das paisagens
-incorporadas à versão 0.9.47 ainda não foram verificadas neste inventário.
-Recursos sem autorização comprovada devem ser retirados da distribuição
-até que a autorização seja confirmada ou substituídos por recursos licenciados.
+
+A Revisão 2 substitui as paisagens anteriores pela coleção FLUXO Nature,
+composta por 13 fotografias provenientes do Wikimedia Commons.
+
+Os autores, fontes, licenças individuais e modificações estão
+documentados no arquivo NATURE-CREDITS.md.
+
+As fotografias e demais componentes de terceiros permanecem sujeitos
+às suas respectivas licenças, independentemente da licença proprietária
+do aplicativo.
+
 A identificação de marcas não implica parceria, patrocínio ou endosso.
+
+A revisão integral das licenças e de eventuais direitos adicionais
+permanece em acompanhamento.
+
 
 Este documento é preliminar e não certifica conformidade integral.
 A licença proprietária do Fluxo não substitui as licenças de terceiros.

@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-0.9.47-E5FF00?style=flat-square">
+  <img src="https://img.shields.io/badge/version-0.9.47%20Rev.2-E5FF00?style=flat-square">
   <img src="https://img.shields.io/badge/status-public%20beta-252525?style=flat-square">
   <img src="https://img.shields.io/badge/platform-Windows%20x64-252525?style=flat-square">
   <img src="https://img.shields.io/badge/price-free-E5FF00?style=flat-square">
@@ -38,10 +38,33 @@ Sem anúncios. Sem mensalidades. Sem cadastro online.
 - Dashboard com gráficos e calendário.
 - Análise financeira e exportação em PDF.
 - Tela de desbloqueio personalizável.
+- FLUXO Nature: 13 paisagens fotográficas.
 - Temas e cores de destaque personalizáveis.
 - Proteção por senha e recuperação offline.
 - Backups locais.
 - Integrações opcionais com Spotify e Discord.
+
+## Public Beta — Revisão 2
+
+Atualização de 29 de novembro de 2026.
+
+- Melhorias na estabilidade e organização do código.
+- Correções nas previsões financeiras recorrentes.
+- Suíte com 92 testes automatizados.
+- Nova coleção de paisagens fotográficas.
+- Simplificação das configurações de inicialização.
+- Otimização do instalador.
+
+A revisão mantém a versão pública 0.9.47.
+
+## FLUXO Nature
+
+Coleção com 13 fotografias provenientes do Wikimedia Commons.
+
+As imagens pertencem aos respectivos autores e permanecem sujeitas às suas licenças individuais.
+
+Consulte os [créditos e licenças das fotografias](NATURE-CREDITS.md).
+
 
 ## Disponibilidade financeira
 
@@ -55,12 +78,12 @@ compromissos financeiros e valores reservados.
 
 ## Download
 
-Os instaladores oficiais serão disponibilizados na seção [Releases](https://github.com/ryzeek0/fluxo-desktop/releases).
+Os instaladores oficiais estão disponíveis na seção [Releases](https://github.com/ryzeek0/fluxo-desktop/releases).
 
 | Informação | Detalhes |
 |---|---|
 | Plataforma | Windows x64 |
-| Versão | 0.9.47 |
+| Versão | 0.9.47 — Revisão 2 |
 | Distribuição | Gratuita |
 | Status | Public Beta |
 | Atualizações | Consulta manual |
