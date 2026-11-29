@@ -1,6 +1,95 @@
+
 # Changelog
 
 Todas as alterações relevantes do Fluxo serão documentadas neste arquivo.
+
+## [0.9.47] — Public Beta
+
+### Interface e experiência do usuário
+- Reformulação da dashboard com melhor hierarquia visual.
+- Reorganização dos indicadores de entradas, saídas e resultado mensal.
+- Melhor aproveitamento do espaço disponível na janela.
+- Dashboard otimizada para utilização sem rolagem em resolução adequada.
+- Padronização de ícones, botões, seletores e animações.
+- Refinamento das transições entre páginas.
+- Reorganização das configurações com navegação por categorias.
+- Melhorias na apresentação dos gráficos financeiros.
+- Novo sistema visual de notificações com indicadores de sucesso, erro, alerta e informação.
+- Remoção de notificações visuais duplicadas.
+
+### Inicialização e personalização
+- Reformulação completa da tela de desbloqueio.
+- Adição dos estilos Imersivo, Split View e Minimalista.
+- Suporte a imagens personalizadas do computador.
+- Alternância de paisagens entre inicializações.
+- Opção de paisagem fixa ou fundo sólido.
+- Personalização da posição do formulário.
+- Controle de escurecimento e desfoque.
+- Pré-visualização da tela de desbloqueio nas configurações.
+- Refinamento da animação de introdução.
+- Melhoria da transição entre desbloqueio e dashboard.
+- Correções na persistência das preferências de inicialização.
+
+### Carteiras e disponibilidade financeira
+- Separação manual entre dinheiro próprio e crédito bancário.
+- Classificação de carteiras de débito, crédito ou recursos mistos.
+- Confirmação manual de saldos e limites.
+- Indicadores de dinheiro livre, comprometido e reservado.
+- Exibição independente do crédito disponível e utilizado.
+- Identificação de déficit financeiro estimado.
+- Indicador visual de utilização do crédito.
+- Simulador de compras à vista.
+- Reformulação do gerenciamento de carteiras.
+- Navegação por abas de disponibilidade, histórico e configurações.
+- Carrossel de carteiras na dashboard.
+- Confirmação financeira opcional durante o cadastro.
+- Preservação das cores e identidades visuais das instituições bancárias.
+
+### Planejamento e análise financeira
+- Reorganização do planejamento por categorias.
+- Separação entre assinaturas, metas, transferências e parcelamentos.
+- Formulário de novo planejamento independente.
+- Melhoria na seleção de períodos da análise financeira.
+- Refinamento dos gráficos e indicadores.
+- Melhor organização das informações de previsão financeira.
+- Padronização visual dos campos de seleção.
+
+### Janela e comportamento
+- Controles de janela disponíveis na tela de desbloqueio.
+- Melhorias na minimização, maximização e restauração.
+- Minimização mantém o aplicativo na barra de tarefas.
+- Fechamento para a bandeja do sistema permanece opcional.
+- Melhor adaptação a diferentes dimensões de janela.
+
+### Correções
+- Correção de sobreposições entre componentes da dashboard.
+- Correção do dimensionamento dos indicadores financeiros.
+- Correção de recortes em cards, gráficos e calendário.
+- Redução de rolagens desnecessárias.
+- Correção de inconsistências visuais durante a navegação.
+- Correção da abertura automática do gerenciamento após criar uma carteira.
+- Melhoria da exibição de múltiplas carteiras na dashboard.
+- Correção das bordas e do recorte contínuo do Split View.
+- Ajustes de contraste, alinhamento e espaçamento.
+
+### Distribuição
+- Atualização da versão pública para 0.9.47.
+- Novo instalador para Windows x64.
+- Atualização das notas de lançamento.
+- Continuidade da distribuição gratuita pelo GitHub.
+
+### Limitações conhecidas
+- Os indicadores de disponibilidade dependem de confirmações manuais.
+- Saldos, compromissos e reservas não são sincronizados automaticamente.
+- Crédito disponível não representa dinheiro próprio.
+- Controle automatizado de faturas ainda em desenvolvimento.
+- Instalador ainda sem assinatura digital.
+- Possíveis avisos do Windows SmartScreen.
+- Atualizações consultadas manualmente.
+- Possibilidade de bugs e inconsistências durante a beta.
+- Validação técnica e revisão de segurança e licenciamento em acompanhamento.
+
+---
 
 ## [0.9.45] — Public Beta Distribution
 
