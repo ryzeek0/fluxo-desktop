@@ -1,11 +1,29 @@
-FLUXO 0.9.45 — THIRD-PARTY NOTICES
-Inventário de dependências de produção / Production dependency inventory
-Revisão: 28/11/2026
+FLUXO 0.9.47 — THIRD-PARTY NOTICES
+Inventário preliminar / Preliminary third-party inventory
+Revisão documental: 29/11/2026
 
-Inventário conservador baseado em npm ls --omit=dev --all e na listagem do app.asar.
-Inclui dependências que podem não ser distribuídas individualmente. Versões e textos recuperados da cópia local anterior do projeto, com versões coincidentes com o inventário atual.
-Os avisos originais permanecem aplicáveis. LICENSES.chromium.html e LICENSE.electron.txt acompanham a distribuição separadamente.
-A conferência dos textos com o pacote final, componentes NSIS e recursos visuais permanece pendente. Este inventário não certifica conformidade integral.
+INVENTÁRIO DE SOFTWARE
+Os textos abaixo foram preservados do inventário da versão 0.9.45,
+revisado em 28/11/2026, baseado em npm ls --omit=dev --all e na listagem
+anterior do app.asar. Podem incluir dependências não distribuídas
+individualmente. A correspondência com o pacote final 0.9.47 ainda
+precisa ser verificada.
+
+Os avisos e condições originais permanecem aplicáveis. A presença dos
+arquivos LICENSES.chromium.html e LICENSE.electron.txt na distribuição
+0.9.47 e os avisos aplicáveis aos componentes NSIS devem ser conferidos.
+
+RECURSOS VISUAIS E MARCAS
+Imagens de paisagens, ícones, fontes, logotipos e marcas de terceiros
+permanecem sujeitos aos direitos e condições de seus respectivos titulares.
+A origem, autoria, licença e permissão de redistribuição das paisagens
+incorporadas à versão 0.9.47 ainda não foram verificadas neste inventário.
+Recursos sem autorização comprovada devem ser retirados da distribuição
+até que a autorização seja confirmada ou substituídos por recursos licenciados.
+A identificação de marcas não implica parceria, patrocínio ou endosso.
+
+Este documento é preliminar e não certifica conformidade integral.
+A licença proprietária do Fluxo não substitui as licenças de terceiros.
 
 ========================================================================
 @electron-internal/extract-zip @ 1.0.10 | MIT
@@ -2111,4 +2129,3 @@ FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
 COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
 IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-
